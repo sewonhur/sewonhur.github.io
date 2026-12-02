@@ -23,3 +23,6 @@ The CV is served from **two** locations — both are linked externally, so repla
 - `assets/Sewon-Hur-CV.pdf` (linked from the site navigation)
 - `personal/CV.pdf` (legacy URL from the previous site)
 
+## Seminars page
+
+`seminars/index.html` lists the seminars Sewon organizes or helps organize, in date order, one `<li class="research-item seminar-item">` per talk (date, speaker, affiliation, series and host). Update it whenever a seminar is scheduled or its details change (date, time, room, paper title), and move finished terms below the current one. The working record of invitations and confirmations is `Sandbox/faculty/seminar/NOTES.md`; only confirmed details go on the page.

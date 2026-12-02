@@ -416,6 +416,14 @@ figcaption {
   border-bottom: 0;
 }
 
+.seminar-item {
+  grid-template-columns: 5rem 1fr;
+}
+
+.seminar-item .item-number {
+  white-space: nowrap;
+}
+
 .item-number {
   color: var(--warm);
   font-family: Georgia, "Times New Roman", serif;
